@@ -2,18 +2,17 @@
   "n_train": 400,
   "n_test": 100,
   "base_rate": 0.294,
-  "auc_logreg": 0.808644973288004,
-  "auc_xgb_raw": 0.7935891209324916,
-  "auc_xgb_calibrated": 0.7887323943661972,
+  "auc_logreg": 0.7965031568722681,
+  "auc_xgb": 0.8057309373482273,
   "precision_top20_logreg": 0.55,
-  "precision_top20_xgb": 0.5,
-  "brier_raw": 0.16957668960094452,
-  "brier_calibrated": 0.18892506923812502,
-  "confusion_at_warm_threshold": {
-    "tn": 59,
-    "fp": 12,
-    "fn": 14,
-    "tp": 15
+  "precision_top20_xgb": 0.55,
+  "brier_logreg": 0.1684994219616782,
+  "brier_xgb": 0.16829641163349152,
+  "confusion_logreg_top_warm_pct": {
+    "tn": 54,
+    "fp": 17,
+    "fn": 11,
+    "tp": 18
   },
-  "note": "Synthetic data: metrics reflect how the labels were generated, not real-world performance."
+  "note": "Synthetic data: metrics reflect how the labels were generated, not real-world performance. Test set is only 100 rows, so calibration bins are noisy."
 }

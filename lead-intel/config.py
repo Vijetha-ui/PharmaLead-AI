@@ -5,11 +5,13 @@ DATA_DIR = Path(".")          # folder holding leads.csv and reps.csv
 OUT_DIR = Path("outputs")
 SEED = 42
 
-# --- Model 1: scoring bands (score = calibrated probability x 100) ---
-# With a ~30% base rate, calibrated scores rarely exceed 60, so 70/40 gives almost no Hot leads.
-# Check the what-if table printed by run_all.py and tune these two numbers.
-HOT, WARM = 50, 30
-INTENT_STRENGTH = {"Demo Request": 3, "Quotation Request": 2, "Product Inquiry": 1, "General Inquiry": 0}
+# --- Model 1: bands ---
+# "rank": top HOT_PCT% of leads are Hot, up to WARM_PCT% (cumulative) are Warm. Stable however scores are spread.
+# "threshold": fixed score cut-offs (score = probability x 100). With a ~30% base rate few leads pass 50.
+BAND_MODE = "rank"  # "rank" or "threshold"
+HOT_PCT, WARM_PCT = 10, 35
+HOT, WARM = 40, 30
+MIN_HINT_POINTS = 3           # hide "what would raise this score" hints smaller than this
 XGB_PARAMS = dict(n_estimators=150, max_depth=3, learning_rate=0.05,
                   subsample=0.9, eval_metric="logloss", random_state=SEED)
 
@@ -23,8 +25,8 @@ REP_WEIGHTS = dict(territory=0.35, specialty=0.30, segment=0.15, workload=0.15, 
 REP_CAP = 40                  # max open leads per rep
 
 # --- Model 4: stalled / risk rules ---
-STALLED_DAYS = 14
-ESCALATE_DAYS = 21
+STALLED_DAYS = 13
+ESCALATE_DAYS = 20
 
 # --- LLM (optional; templates are used if no key or the call fails) ---
 LLM_MODEL = "claude-sonnet-5-5"

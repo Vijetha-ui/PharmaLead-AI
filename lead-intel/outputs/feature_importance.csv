@@ -1,0 +1,12 @@
+,logistic_mean_abs_contribution,xgboost_mean_abs_shap
+org_type,0.2526,0.1497
+source,0.0843,0.0506
+intent,0.5501,0.4706
+product_interest,0.1788,0.1588
+territory,0.074,0.0615
+website_visits,0.1366,0.171
+webinar_attended,0.1585,0.1242
+est_value_lakh,0.0885,0.3146
+days_since_contact,0.4453,0.4549
+territory_fit,0.1849,0.0728
+source_rate,0.1234,0.0667

@@ -1,0 +1,19 @@
+{
+  "bands": {
+    "hot": 70,
+    "warm": 40
+  },
+  "rep_weights": {
+    "territory": 0.35,
+    "specialty": 0.3,
+    "segment": 0.15,
+    "workload": 0.15,
+    "relationship": 0.05
+  },
+  "dedupe": {
+    "auto_merge": 0.9,
+    "review": 0.75
+  },
+  "stalled_days": 14,
+  "escalate_days": 21
+}

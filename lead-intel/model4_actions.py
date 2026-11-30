@@ -15,6 +15,8 @@ def stalled_status(r):
 
 def next_best_action(r):
     """Rules decide the action; the LLM only writes the wording."""
+    if r.intent == "Demo Request":            # a demo request always gets a call, whatever the band
+        return "Call within 24h and book a demo"
     if r.band == "Hot":
         if r.intent == "Demo Request":
             return "Call within 24h and book a demo"

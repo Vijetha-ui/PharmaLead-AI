@@ -1,0 +1,526 @@
+name,org_type,city,territory,department,bed_size
+Apex Dr. (Fake) Clinic 1,HCP,Mumbai,West,Oncology,0
+Green Cross Multispeciality Hospital 2,Hospital,Lucknow,North,Pharmacy,250
+Metro Diagnostics Lab 3,Laboratory,Chennai,South,Pathology,0
+Vertex Pharmacy 4,Pharmacy,Mumbai,West,General,0
+Medicare Clinic 5,Clinic,Delhi,North,Cardiology,0
+Metro Clinic 6,Clinic,Pune,West,Pathology,0
+Apex Multispeciality Hospital 7,Hospital,Bengaluru,South,Oncology,100
+Care Plus Pharma Distributors 8,Distributor,Kolkata,East,Oncology,0
+Vertex Dr. (Fake) Clinic 9,HCP,Pune,West,Pathology,0
+Green Cross Clinic 10,Clinic,Chennai,South,General,0
+Orion Dr. (Fake) Clinic 11,HCP,Delhi,North,Pharmacy,0
+Apex Clinic 12,Clinic,Chennai,South,Oncology,0
+Green Cross Pharma Distributors 13,Distributor,Hyderabad,South,General,0
+Vertex Diagnostics Lab 14,Laboratory,Lucknow,North,Cardiology,0
+Metro Dr. (Fake) Clinic 15,HCP,Mumbai,West,Cardiology,0
+Apex Multispeciality Hospital 16,Hospital,Delhi,North,Pathology,250
+Medicare Dr. (Fake) Clinic 17,HCP,Kolkata,East,General,0
+Sunrise Pharma Distributors 18,Distributor,Kolkata,East,Pharmacy,0
+Lifeline Clinic 19,Clinic,Kolkata,East,Cardiology,0
+Sunrise Dr. (Fake) Clinic 20,HCP,Chennai,South,Cardiology,0
+Noble Pharma Distributors 21,Distributor,Mumbai,West,Oncology,0
+Noble Pharma Distributors 22,Distributor,Pune,West,Pathology,0
+Vertex Dr. (Fake) Clinic 23,HCP,Bengaluru,South,General,0
+Lifeline Dr. (Fake) Clinic 24,HCP,Chennai,South,Pharmacy,0
+Metro Dr. (Fake) Clinic 25,HCP,Mumbai,West,Cardiology,0
+Vertex Diagnostics Lab 26,Laboratory,Mumbai,West,Pathology,0
+Orion Multispeciality Hospital 27,Hospital,Bengaluru,South,Oncology,100
+Vertex Multispeciality Hospital 28,Hospital,Mumbai,West,Cardiology,50
+Care Plus Pharmacy 29,Pharmacy,Bengaluru,South,Pathology,0
+Green Cross Multispeciality Hospital 30,Hospital,Hyderabad,South,Pathology,250
+Green Cross Diagnostics Lab 31,Laboratory,Kolkata,East,Oncology,0
+Lifeline Clinic 32,Clinic,Pune,West,Cardiology,0
+Care Plus Pharmacy 33,Pharmacy,Hyderabad,South,Pathology,0
+Vertex Diagnostics Lab 34,Laboratory,Bengaluru,South,Cardiology,0
+Medicare Pharma Distributors 35,Distributor,Hyderabad,South,Pathology,0
+Green Cross Pharma Distributors 36,Distributor,Mumbai,West,Pharmacy,0
+Green Cross Pharma Distributors 37,Distributor,Delhi,North,Cardiology,0
+Vertex Multispeciality Hospital 38,Hospital,Pune,West,Pathology,250
+Metro Diagnostics Lab 39,Laboratory,Hyderabad,South,Cardiology,0
+Noble Dr. (Fake) Clinic 40,HCP,Chennai,South,Pathology,0
+Vertex Dr. (Fake) Clinic 41,HCP,Mumbai,West,Pathology,0
+Care Plus Multispeciality Hospital 42,Hospital,Pune,West,Pharmacy,500
+Noble Clinic 43,Clinic,Lucknow,North,Oncology,0
+Metro Clinic 44,Clinic,Lucknow,North,General,0
+Apex Pharmacy 45,Pharmacy,Hyderabad,South,Pharmacy,0
+Medicare Clinic 46,Clinic,Pune,West,Pharmacy,0
+Noble Multispeciality Hospital 47,Hospital,Kolkata,East,Oncology,50
+Apex Pharmacy 48,Pharmacy,Bengaluru,South,Cardiology,0
+Apex Dr. (Fake) Clinic 49,HCP,Mumbai,West,Pharmacy,0
+Care Plus Pharma Distributors 50,Distributor,Lucknow,North,General,0
+Care Plus Pharmacy 51,Pharmacy,Pune,West,General,0
+Vertex Diagnostics Lab 52,Laboratory,Delhi,North,Oncology,0
+Noble Multispeciality Hospital 53,Hospital,Lucknow,North,Pharmacy,500
+Metro Dr. (Fake) Clinic 54,HCP,Bengaluru,South,General,0
+Orion Pharma Distributors 55,Distributor,Mumbai,West,Pharmacy,0
+Orion Pharma Distributors 56,Distributor,Hyderabad,South,Pathology,0
+Noble Multispeciality Hospital 57,Hospital,Chennai,South,Pharmacy,100
+Noble Diagnostics Lab 58,Laboratory,Delhi,North,Cardiology,0
+Medicare Multispeciality Hospital 59,Hospital,Delhi,North,Oncology,100
+Medicare Multispeciality Hospital 60,Hospital,Hyderabad,South,General,250
+Lifeline Diagnostics Lab 61,Laboratory,Delhi,North,Oncology,0
+Noble Dr. (Fake) Clinic 62,HCP,Lucknow,North,Pharmacy,0
+Metro Diagnostics Lab 63,Laboratory,Chennai,South,Cardiology,0
+Noble Diagnostics Lab 64,Laboratory,Bengaluru,South,General,0
+Care Plus Pharma Distributors 65,Distributor,Hyderabad,South,Cardiology,0
+Vertex Pharmacy 66,Pharmacy,Pune,West,General,0
+Vertex Pharmacy 67,Pharmacy,Lucknow,North,Cardiology,0
+Green Cross Diagnostics Lab 68,Laboratory,Delhi,North,Oncology,0
+Care Plus Pharma Distributors 69,Distributor,Kolkata,East,Cardiology,0
+Medicare Multispeciality Hospital 70,Hospital,Pune,West,Pathology,50
+Noble Dr. (Fake) Clinic 71,HCP,Delhi,North,General,0
+Vertex Pharmacy 72,Pharmacy,Mumbai,West,Pharmacy,0
+Green Cross Pharmacy 73,Pharmacy,Kolkata,East,Pathology,0
+Green Cross Multispeciality Hospital 74,Hospital,Hyderabad,South,Oncology,500
+Sunrise Pharma Distributors 75,Distributor,Chennai,South,Cardiology,0
+Apex Pharma Distributors 76,Distributor,Chennai,South,Pathology,0
+Apex Dr. (Fake) Clinic 77,HCP,Pune,West,Pathology,0
+Orion Clinic 78,Clinic,Lucknow,North,General,0
+Medicare Multispeciality Hospital 79,Hospital,Chennai,South,Cardiology,100
+Noble Clinic 80,Clinic,Bengaluru,South,Cardiology,0
+Apex Diagnostics Lab 81,Laboratory,Kolkata,East,Cardiology,0
+Apex Clinic 82,Clinic,Lucknow,North,Oncology,0
+Metro Clinic 83,Clinic,Pune,West,Oncology,0
+Orion Diagnostics Lab 84,Laboratory,Kolkata,East,Cardiology,0
+Medicare Multispeciality Hospital 85,Hospital,Chennai,South,Cardiology,100
+Green Cross Pharmacy 86,Pharmacy,Kolkata,East,Cardiology,0
+Vertex Pharma Distributors 87,Distributor,Delhi,North,Pharmacy,0
+Orion Pharma Distributors 88,Distributor,Bengaluru,South,Cardiology,0
+Noble Multispeciality Hospital 89,Hospital,Kolkata,East,General,250
+Green Cross Multispeciality Hospital 90,Hospital,Mumbai,West,Pathology,250
+Lifeline Pharmacy 91,Pharmacy,Mumbai,West,Oncology,0
+Apex Multispeciality Hospital 92,Hospital,Kolkata,East,General,100
+Medicare Pharma Distributors 93,Distributor,Kolkata,East,Cardiology,0
+Green Cross Clinic 94,Clinic,Chennai,South,Pathology,0
+Lifeline Diagnostics Lab 95,Laboratory,Kolkata,East,Oncology,0
+Medicare Diagnostics Lab 96,Laboratory,Mumbai,West,Pathology,0
+Noble Pharmacy 97,Pharmacy,Lucknow,North,Pharmacy,0
+Apex Multispeciality Hospital 98,Hospital,Kolkata,East,Oncology,100
+Green Cross Multispeciality Hospital 99,Hospital,Kolkata,East,Pathology,500
+Vertex Dr. (Fake) Clinic 100,HCP,Lucknow,North,Oncology,0
+Apex Diagnostics Lab 101,Laboratory,Mumbai,West,Pharmacy,0
+Sunrise Pharmacy 102,Pharmacy,Pune,West,General,0
+Metro Clinic 103,Clinic,Lucknow,North,Pharmacy,0
+Metro Clinic 104,Clinic,Kolkata,East,Cardiology,0
+Care Plus Pharma Distributors 105,Distributor,Pune,West,Pharmacy,0
+Orion Pharma Distributors 106,Distributor,Pune,West,General,0
+Metro Dr. (Fake) Clinic 107,HCP,Delhi,North,Pathology,0
+Metro Multispeciality Hospital 108,Hospital,Bengaluru,South,Cardiology,250
+Lifeline Clinic 109,Clinic,Pune,West,Oncology,0
+Apex Diagnostics Lab 110,Laboratory,Hyderabad,South,Pharmacy,0
+Lifeline Diagnostics Lab 111,Laboratory,Pune,West,General,0
+Lifeline Pharma Distributors 112,Distributor,Chennai,South,Pharmacy,0
+Green Cross Pharma Distributors 113,Distributor,Bengaluru,South,General,0
+Apex Pharmacy 114,Pharmacy,Delhi,North,Oncology,0
+Apex Dr. (Fake) Clinic 115,HCP,Mumbai,West,Oncology,0
+Orion Multispeciality Hospital 116,Hospital,Pune,West,Oncology,250
+Metro Pharmacy 117,Pharmacy,Lucknow,North,General,0
+Vertex Diagnostics Lab 118,Laboratory,Bengaluru,South,Pathology,0
+Care Plus Pharmacy 119,Pharmacy,Delhi,North,Pharmacy,0
+Medicare Pharma Distributors 120,Distributor,Chennai,South,Oncology,0
+Care Plus Clinic 121,Clinic,Chennai,South,Oncology,0
+Green Cross Dr. (Fake) Clinic 122,HCP,Bengaluru,South,Cardiology,0
+Sunrise Multispeciality Hospital 123,Hospital,Hyderabad,South,General,500
+Care Plus Pharmacy 124,Pharmacy,Lucknow,North,Oncology,0
+Care Plus Multispeciality Hospital 125,Hospital,Kolkata,East,General,100
+Sunrise Pharma Distributors 126,Distributor,Bengaluru,South,Cardiology,0
+Vertex Multispeciality Hospital 127,Hospital,Chennai,South,Pharmacy,50
+Metro Diagnostics Lab 128,Laboratory,Lucknow,North,Pathology,0
+Noble Pharmacy 129,Pharmacy,Mumbai,West,Cardiology,0
+Noble Multispeciality Hospital 130,Hospital,Delhi,North,Cardiology,50
+Apex Multispeciality Hospital 131,Hospital,Chennai,South,Cardiology,50
+Apex Dr. (Fake) Clinic 132,HCP,Delhi,North,Cardiology,0
+Green Cross Pharmacy 133,Pharmacy,Bengaluru,South,Pathology,0
+Vertex Clinic 134,Clinic,Chennai,South,Pathology,0
+Metro Dr. (Fake) Clinic 135,HCP,Bengaluru,South,Pharmacy,0
+Lifeline Diagnostics Lab 136,Laboratory,Bengaluru,South,Pharmacy,0
+Noble Multispeciality Hospital 137,Hospital,Mumbai,West,Cardiology,50
+Sunrise Dr. (Fake) Clinic 138,HCP,Chennai,South,Oncology,0
+Orion Pharmacy 139,Pharmacy,Lucknow,North,Pathology,0
+Metro Multispeciality Hospital 140,Hospital,Pune,West,General,250
+Medicare Multispeciality Hospital 141,Hospital,Bengaluru,South,General,500
+Noble Multispeciality Hospital 142,Hospital,Kolkata,East,Pathology,250
+Apex Pharmacy 143,Pharmacy,Delhi,North,General,0
+Metro Dr. (Fake) Clinic 144,HCP,Lucknow,North,General,0
+Metro Diagnostics Lab 145,Laboratory,Hyderabad,South,Cardiology,0
+Care Plus Dr. (Fake) Clinic 146,HCP,Lucknow,North,Oncology,0
+Care Plus Clinic 147,Clinic,Chennai,South,Pathology,0
+Medicare Pharmacy 148,Pharmacy,Hyderabad,South,Oncology,0
+Lifeline Pharmacy 149,Pharmacy,Chennai,South,Pharmacy,0
+Vertex Dr. (Fake) Clinic 150,HCP,Delhi,North,Oncology,0
+Vertex Dr. (Fake) Clinic 151,HCP,Bengaluru,South,Oncology,0
+Metro Multispeciality Hospital 152,Hospital,Chennai,South,General,50
+Vertex Dr. (Fake) Clinic 153,HCP,Mumbai,West,Pathology,0
+Care Plus Diagnostics Lab 154,Laboratory,Chennai,South,Pathology,0
+Vertex Dr. (Fake) Clinic 155,HCP,Hyderabad,South,Oncology,0
+Apex Pharmacy 156,Pharmacy,Delhi,North,General,0
+Vertex Pharmacy 157,Pharmacy,Hyderabad,South,Pathology,0
+Lifeline Pharmacy 158,Pharmacy,Lucknow,North,Pharmacy,0
+Noble Pharmacy 159,Pharmacy,Chennai,South,Oncology,0
+Medicare Pharma Distributors 160,Distributor,Mumbai,West,Oncology,0
+Vertex Dr. (Fake) Clinic 161,HCP,Bengaluru,South,Pharmacy,0
+Sunrise Clinic 162,Clinic,Kolkata,East,Cardiology,0
+Medicare Pharmacy 163,Pharmacy,Kolkata,East,Pharmacy,0
+Orion Dr. (Fake) Clinic 164,HCP,Kolkata,East,Cardiology,0
+Green Cross Dr. (Fake) Clinic 165,HCP,Hyderabad,South,Cardiology,0
+Green Cross Dr. (Fake) Clinic 166,HCP,Chennai,South,Pathology,0
+Orion Multispeciality Hospital 167,Hospital,Mumbai,West,Oncology,250
+Medicare Multispeciality Hospital 168,Hospital,Delhi,North,Pharmacy,50
+Sunrise Clinic 169,Clinic,Hyderabad,South,Pharmacy,0
+Apex Dr. (Fake) Clinic 170,HCP,Bengaluru,South,Oncology,0
+Medicare Multispeciality Hospital 171,Hospital,Pune,West,General,500
+Metro Multispeciality Hospital 172,Hospital,Kolkata,East,General,250
+Medicare Multispeciality Hospital 173,Hospital,Delhi,North,Pharmacy,100
+Noble Dr. (Fake) Clinic 174,HCP,Bengaluru,South,Pathology,0
+Vertex Diagnostics Lab 175,Laboratory,Chennai,South,Pathology,0
+Sunrise Diagnostics Lab 176,Laboratory,Hyderabad,South,Cardiology,0
+Lifeline Pharmacy 177,Pharmacy,Kolkata,East,Pharmacy,0
+Sunrise Multispeciality Hospital 178,Hospital,Mumbai,West,Pharmacy,50
+Green Cross Multispeciality Hospital 179,Hospital,Mumbai,West,General,100
+Orion Pharma Distributors 180,Distributor,Lucknow,North,Cardiology,0
+Apex Dr. (Fake) Clinic 181,HCP,Pune,West,Pharmacy,0
+Apex Diagnostics Lab 182,Laboratory,Chennai,South,Pharmacy,0
+Vertex Pharmacy 183,Pharmacy,Kolkata,East,Pharmacy,0
+Apex Diagnostics Lab 184,Laboratory,Bengaluru,South,Pathology,0
+Sunrise Clinic 185,Clinic,Kolkata,East,General,0
+Metro Dr. (Fake) Clinic 186,HCP,Bengaluru,South,Pathology,0
+Care Plus Dr. (Fake) Clinic 187,HCP,Hyderabad,South,Cardiology,0
+Care Plus Clinic 188,Clinic,Kolkata,East,Oncology,0
+Orion Dr. (Fake) Clinic 189,HCP,Pune,West,Pathology,0
+Vertex Pharma Distributors 190,Distributor,Chennai,South,Cardiology,0
+Vertex Pharmacy 191,Pharmacy,Hyderabad,South,Cardiology,0
+Care Plus Multispeciality Hospital 192,Hospital,Delhi,North,General,50
+Noble Multispeciality Hospital 193,Hospital,Pune,West,Pharmacy,50
+Orion Diagnostics Lab 194,Laboratory,Chennai,South,Pathology,0
+Noble Clinic 195,Clinic,Hyderabad,South,General,0
+Vertex Pharmacy 196,Pharmacy,Mumbai,West,Pathology,0
+Metro Pharmacy 197,Pharmacy,Pune,West,Cardiology,0
+Metro Pharmacy 198,Pharmacy,Delhi,North,Pharmacy,0
+Metro Clinic 199,Clinic,Lucknow,North,Cardiology,0
+Noble Pharma Distributors 200,Distributor,Mumbai,West,General,0
+Vertex Pharma Distributors 201,Distributor,Mumbai,West,Oncology,0
+Care Plus Clinic 202,Clinic,Delhi,North,Oncology,0
+Green Cross Multispeciality Hospital 203,Hospital,Bengaluru,South,Pathology,50
+Medicare Dr. (Fake) Clinic 204,HCP,Delhi,North,General,0
+Care Plus Multispeciality Hospital 205,Hospital,Lucknow,North,Pharmacy,500
+Green Cross Dr. (Fake) Clinic 206,HCP,Kolkata,East,Oncology,0
+Noble Diagnostics Lab 207,Laboratory,Bengaluru,South,General,0
+Care Plus Dr. (Fake) Clinic 208,HCP,Kolkata,East,Pharmacy,0
+Lifeline Diagnostics Lab 209,Laboratory,Delhi,North,Cardiology,0
+Orion Pharmacy 210,Pharmacy,Delhi,North,Cardiology,0
+Noble Diagnostics Lab 211,Laboratory,Hyderabad,South,Cardiology,0
+Orion Dr. (Fake) Clinic 212,HCP,Pune,West,Cardiology,0
+Metro Pharmacy 213,Pharmacy,Bengaluru,South,Oncology,0
+Metro Pharmacy 214,Pharmacy,Bengaluru,South,Pathology,0
+Sunrise Pharmacy 215,Pharmacy,Mumbai,West,Cardiology,0
+Care Plus Clinic 216,Clinic,Lucknow,North,Pharmacy,0
+Care Plus Diagnostics Lab 217,Laboratory,Kolkata,East,Pharmacy,0
+Metro Diagnostics Lab 218,Laboratory,Pune,West,Pathology,0
+Medicare Diagnostics Lab 219,Laboratory,Pune,West,Pathology,0
+Noble Dr. (Fake) Clinic 220,HCP,Lucknow,North,Pharmacy,0
+Orion Pharma Distributors 221,Distributor,Pune,West,Pharmacy,0
+Metro Clinic 222,Clinic,Chennai,South,General,0
+Noble Multispeciality Hospital 223,Hospital,Chennai,South,Pathology,250
+Noble Dr. (Fake) Clinic 224,HCP,Hyderabad,South,Oncology,0
+Apex Pharmacy 225,Pharmacy,Bengaluru,South,Pathology,0
+Lifeline Clinic 226,Clinic,Lucknow,North,Cardiology,0
+Metro Multispeciality Hospital 227,Hospital,Pune,West,Pathology,50
+Green Cross Clinic 228,Clinic,Kolkata,East,Pharmacy,0
+Vertex Clinic 229,Clinic,Bengaluru,South,Cardiology,0
+Care Plus Pharma Distributors 230,Distributor,Lucknow,North,Pathology,0
+Green Cross Clinic 231,Clinic,Bengaluru,South,Oncology,0
+Green Cross Pharmacy 232,Pharmacy,Bengaluru,South,Cardiology,0
+Apex Pharma Distributors 233,Distributor,Pune,West,General,0
+Noble Pharma Distributors 234,Distributor,Delhi,North,Pathology,0
+Care Plus Dr. (Fake) Clinic 235,HCP,Chennai,South,Pathology,0
+Metro Dr. (Fake) Clinic 236,HCP,Mumbai,West,Pharmacy,0
+Apex Pharmacy 237,Pharmacy,Kolkata,East,General,0
+Green Cross Dr. (Fake) Clinic 238,HCP,Kolkata,East,General,0
+Vertex Multispeciality Hospital 239,Hospital,Lucknow,North,Oncology,500
+Green Cross Pharma Distributors 240,Distributor,Bengaluru,South,General,0
+Orion Diagnostics Lab 241,Laboratory,Lucknow,North,Cardiology,0
+Lifeline Diagnostics Lab 242,Laboratory,Chennai,South,General,0
+Care Plus Diagnostics Lab 243,Laboratory,Kolkata,East,Oncology,0
+Apex Diagnostics Lab 244,Laboratory,Mumbai,West,Cardiology,0
+Metro Multispeciality Hospital 245,Hospital,Chennai,South,Cardiology,50
+Orion Multispeciality Hospital 246,Hospital,Lucknow,North,General,50
+Metro Diagnostics Lab 247,Laboratory,Mumbai,West,Cardiology,0
+Noble Clinic 248,Clinic,Mumbai,West,Pharmacy,0
+Sunrise Pharma Distributors 249,Distributor,Kolkata,East,Cardiology,0
+Green Cross Pharma Distributors 250,Distributor,Hyderabad,South,Oncology,0
+Orion Pharmacy 251,Pharmacy,Hyderabad,South,Pharmacy,0
+Medicare Clinic 252,Clinic,Pune,West,General,0
+Sunrise Pharmacy 253,Pharmacy,Mumbai,West,General,0
+Orion Dr. (Fake) Clinic 254,HCP,Mumbai,West,Cardiology,0
+Orion Pharmacy 255,Pharmacy,Chennai,South,General,0
+Orion Diagnostics Lab 256,Laboratory,Lucknow,North,Pharmacy,0
+Vertex Pharmacy 257,Pharmacy,Kolkata,East,Pathology,0
+Care Plus Multispeciality Hospital 258,Hospital,Pune,West,Pharmacy,50
+Care Plus Clinic 259,Clinic,Kolkata,East,Pathology,0
+Vertex Pharma Distributors 260,Distributor,Hyderabad,South,General,0
+Apex Multispeciality Hospital 261,Hospital,Bengaluru,South,Cardiology,50
+Medicare Clinic 262,Clinic,Bengaluru,South,Pharmacy,0
+Sunrise Pharmacy 263,Pharmacy,Kolkata,East,Oncology,0
+Sunrise Dr. (Fake) Clinic 264,HCP,Pune,West,General,0
+Vertex Dr. (Fake) Clinic 265,HCP,Pune,West,Cardiology,0
+Green Cross Pharmacy 266,Pharmacy,Mumbai,West,Oncology,0
+Care Plus Pharma Distributors 267,Distributor,Lucknow,North,Pharmacy,0
+Metro Pharma Distributors 268,Distributor,Delhi,North,Oncology,0
+Sunrise Pharma Distributors 269,Distributor,Pune,West,Oncology,0
+Sunrise Clinic 270,Clinic,Delhi,North,Oncology,0
+Metro Diagnostics Lab 271,Laboratory,Hyderabad,South,Cardiology,0
+Apex Pharmacy 272,Pharmacy,Hyderabad,South,Pathology,0
+Vertex Dr. (Fake) Clinic 273,HCP,Lucknow,North,Pathology,0
+Noble Dr. (Fake) Clinic 274,HCP,Lucknow,North,Pathology,0
+Apex Clinic 275,Clinic,Chennai,South,General,0
+Apex Diagnostics Lab 276,Laboratory,Delhi,North,Oncology,0
+Noble Multispeciality Hospital 277,Hospital,Hyderabad,South,Oncology,500
+Metro Dr. (Fake) Clinic 278,HCP,Chennai,South,Cardiology,0
+Metro Dr. (Fake) Clinic 279,HCP,Mumbai,West,Oncology,0
+Lifeline Clinic 280,Clinic,Chennai,South,Pathology,0
+Metro Clinic 281,Clinic,Kolkata,East,Pharmacy,0
+Vertex Dr. (Fake) Clinic 282,HCP,Lucknow,North,Pathology,0
+Vertex Clinic 283,Clinic,Pune,West,Pathology,0
+Metro Pharmacy 284,Pharmacy,Kolkata,East,Pharmacy,0
+Metro Dr. (Fake) Clinic 285,HCP,Mumbai,West,Pharmacy,0
+Green Cross Clinic 286,Clinic,Kolkata,East,Pathology,0
+Noble Pharmacy 287,Pharmacy,Hyderabad,South,Pharmacy,0
+Care Plus Dr. (Fake) Clinic 288,HCP,Lucknow,North,General,0
+Medicare Multispeciality Hospital 289,Hospital,Chennai,South,Pathology,100
+Noble Pharma Distributors 290,Distributor,Delhi,North,Pharmacy,0
+Orion Pharmacy 291,Pharmacy,Mumbai,West,Pharmacy,0
+Orion Diagnostics Lab 292,Laboratory,Bengaluru,South,Pathology,0
+Vertex Pharmacy 293,Pharmacy,Hyderabad,South,Pathology,0
+Orion Multispeciality Hospital 294,Hospital,Kolkata,East,Cardiology,500
+Lifeline Diagnostics Lab 295,Laboratory,Chennai,South,General,0
+Noble Pharma Distributors 296,Distributor,Mumbai,West,Cardiology,0
+Metro Clinic 297,Clinic,Kolkata,East,Cardiology,0
+Care Plus Multispeciality Hospital 298,Hospital,Chennai,South,Cardiology,250
+Metro Pharma Distributors 299,Distributor,Delhi,North,Oncology,0
+Green Cross Dr. (Fake) Clinic 300,HCP,Hyderabad,South,Cardiology,0
+Care Plus Diagnostics Lab 301,Laboratory,Hyderabad,South,Pharmacy,0
+Care Plus Pharmacy 302,Pharmacy,Hyderabad,South,Cardiology,0
+Orion Diagnostics Lab 303,Laboratory,Bengaluru,South,Oncology,0
+Noble Pharma Distributors 304,Distributor,Kolkata,East,Oncology,0
+Care Plus Diagnostics Lab 305,Laboratory,Mumbai,West,Pathology,0
+Green Cross Multispeciality Hospital 306,Hospital,Chennai,South,Pathology,500
+Medicare Pharma Distributors 307,Distributor,Chennai,South,Cardiology,0
+Medicare Multispeciality Hospital 308,Hospital,Mumbai,West,Oncology,500
+Sunrise Clinic 309,Clinic,Mumbai,West,Pathology,0
+Metro Diagnostics Lab 310,Laboratory,Pune,West,General,0
+Green Cross Pharma Distributors 311,Distributor,Bengaluru,South,Pathology,0
+Orion Clinic 312,Clinic,Lucknow,North,Pathology,0
+Noble Pharmacy 313,Pharmacy,Chennai,South,Pharmacy,0
+Orion Multispeciality Hospital 314,Hospital,Chennai,South,Oncology,100
+Vertex Pharma Distributors 315,Distributor,Pune,West,Pathology,0
+Sunrise Pharmacy 316,Pharmacy,Bengaluru,South,Cardiology,0
+Orion Clinic 317,Clinic,Kolkata,East,Pathology,0
+Green Cross Diagnostics Lab 318,Laboratory,Hyderabad,South,Cardiology,0
+Noble Clinic 319,Clinic,Bengaluru,South,Oncology,0
+Medicare Multispeciality Hospital 320,Hospital,Bengaluru,South,Oncology,500
+Apex Multispeciality Hospital 321,Hospital,Delhi,North,Pharmacy,50
+Vertex Multispeciality Hospital 322,Hospital,Chennai,South,Pathology,250
+Apex Pharmacy 323,Pharmacy,Hyderabad,South,Oncology,0
+Metro Clinic 324,Clinic,Lucknow,North,Oncology,0
+Noble Pharma Distributors 325,Distributor,Delhi,North,Pharmacy,0
+Sunrise Dr. (Fake) Clinic 326,HCP,Pune,West,Oncology,0
+Orion Multispeciality Hospital 327,Hospital,Mumbai,West,General,500
+Vertex Multispeciality Hospital 328,Hospital,Delhi,North,Pharmacy,250
+Apex Clinic 329,Clinic,Kolkata,East,Pharmacy,0
+Care Plus Pharma Distributors 330,Distributor,Pune,West,Pathology,0
+Apex Clinic 331,Clinic,Pune,West,Oncology,0
+Green Cross Pharma Distributors 332,Distributor,Chennai,South,Pharmacy,0
+Orion Pharma Distributors 333,Distributor,Chennai,South,Pathology,0
+Sunrise Pharmacy 334,Pharmacy,Hyderabad,South,Pathology,0
+Apex Clinic 335,Clinic,Pune,West,Pharmacy,0
+Orion Dr. (Fake) Clinic 336,HCP,Chennai,South,Pathology,0
+Apex Clinic 337,Clinic,Pune,West,Oncology,0
+Noble Pharma Distributors 338,Distributor,Delhi,North,Cardiology,0
+Medicare Pharmacy 339,Pharmacy,Lucknow,North,Pharmacy,0
+Apex Dr. (Fake) Clinic 340,HCP,Delhi,North,Pathology,0
+Green Cross Multispeciality Hospital 341,Hospital,Kolkata,East,Oncology,50
+Metro Dr. (Fake) Clinic 342,HCP,Pune,West,Pathology,0
+Lifeline Dr. (Fake) Clinic 343,HCP,Mumbai,West,Cardiology,0
+Sunrise Multispeciality Hospital 344,Hospital,Delhi,North,Cardiology,500
+Sunrise Pharma Distributors 345,Distributor,Kolkata,East,Cardiology,0
+Vertex Dr. (Fake) Clinic 346,HCP,Lucknow,North,General,0
+Metro Pharma Distributors 347,Distributor,Chennai,South,Pathology,0
+Vertex Diagnostics Lab 348,Laboratory,Lucknow,North,Cardiology,0
+Lifeline Dr. (Fake) Clinic 349,HCP,Chennai,South,Pharmacy,0
+Green Cross Clinic 350,Clinic,Kolkata,East,Cardiology,0
+Medicare Pharmacy 351,Pharmacy,Bengaluru,South,Cardiology,0
+Green Cross Multispeciality Hospital 352,Hospital,Pune,West,Cardiology,50
+Orion Clinic 353,Clinic,Chennai,South,General,0
+Apex Pharma Distributors 354,Distributor,Delhi,North,Pharmacy,0
+Vertex Clinic 355,Clinic,Chennai,South,Pharmacy,0
+Orion Pharmacy 356,Pharmacy,Lucknow,North,General,0
+Orion Diagnostics Lab 357,Laboratory,Pune,West,General,0
+Sunrise Pharma Distributors 358,Distributor,Kolkata,East,Pathology,0
+Care Plus Dr. (Fake) Clinic 359,HCP,Mumbai,West,General,0
+Noble Diagnostics Lab 360,Laboratory,Delhi,North,Cardiology,0
+Orion Diagnostics Lab 361,Laboratory,Bengaluru,South,Cardiology,0
+Care Plus Clinic 362,Clinic,Pune,West,Pharmacy,0
+Medicare Clinic 363,Clinic,Hyderabad,South,General,0
+Metro Diagnostics Lab 364,Laboratory,Hyderabad,South,General,0
+Sunrise Clinic 365,Clinic,Mumbai,West,General,0
+Sunrise Clinic 366,Clinic,Delhi,North,Cardiology,0
+Vertex Diagnostics Lab 367,Laboratory,Chennai,South,Pathology,0
+Orion Pharmacy 368,Pharmacy,Lucknow,North,Pharmacy,0
+Noble Clinic 369,Clinic,Hyderabad,South,General,0
+Metro Dr. (Fake) Clinic 370,HCP,Lucknow,North,Pharmacy,0
+Orion Dr. (Fake) Clinic 371,HCP,Chennai,South,General,0
+Orion Multispeciality Hospital 372,Hospital,Delhi,North,Cardiology,50
+Sunrise Multispeciality Hospital 373,Hospital,Bengaluru,South,Pharmacy,100
+Care Plus Pharma Distributors 374,Distributor,Delhi,North,Oncology,0
+Lifeline Pharmacy 375,Pharmacy,Mumbai,West,Cardiology,0
+Vertex Multispeciality Hospital 376,Hospital,Chennai,South,Pharmacy,50
+Sunrise Dr. (Fake) Clinic 377,HCP,Kolkata,East,Cardiology,0
+Medicare Diagnostics Lab 378,Laboratory,Mumbai,West,Cardiology,0
+Medicare Diagnostics Lab 379,Laboratory,Pune,West,Oncology,0
+Noble Diagnostics Lab 380,Laboratory,Bengaluru,South,Cardiology,0
+Lifeline Multispeciality Hospital 381,Hospital,Mumbai,West,Cardiology,50
+Apex Pharmacy 382,Pharmacy,Pune,West,Pathology,0
+Orion Diagnostics Lab 383,Laboratory,Kolkata,East,Pathology,0
+Apex Pharmacy 384,Pharmacy,Chennai,South,General,0
+Care Plus Pharma Distributors 385,Distributor,Lucknow,North,Pharmacy,0
+Care Plus Pharmacy 386,Pharmacy,Bengaluru,South,Oncology,0
+Sunrise Clinic 387,Clinic,Hyderabad,South,Pathology,0
+Vertex Dr. (Fake) Clinic 388,HCP,Pune,West,Oncology,0
+Sunrise Dr. (Fake) Clinic 389,HCP,Kolkata,East,Pathology,0
+Metro Multispeciality Hospital 390,Hospital,Chennai,South,Pathology,50
+Metro Pharmacy 391,Pharmacy,Kolkata,East,General,0
+Sunrise Pharmacy 392,Pharmacy,Lucknow,North,General,0
+Vertex Diagnostics Lab 393,Laboratory,Bengaluru,South,General,0
+Green Cross Clinic 394,Clinic,Hyderabad,South,Oncology,0
+Noble Pharma Distributors 395,Distributor,Mumbai,West,Oncology,0
+Care Plus Multispeciality Hospital 396,Hospital,Pune,West,Pharmacy,500
+Sunrise Clinic 397,Clinic,Mumbai,West,General,0
+Care Plus Diagnostics Lab 398,Laboratory,Kolkata,East,Oncology,0
+Lifeline Dr. (Fake) Clinic 399,HCP,Kolkata,East,General,0
+Green Cross Pharmacy 400,Pharmacy,Chennai,South,Pathology,0
+Medicare Pharmacy 401,Pharmacy,Mumbai,West,Pathology,0
+Metro Clinic 402,Clinic,Hyderabad,South,Oncology,0
+Noble Pharmacy 403,Pharmacy,Pune,West,Pathology,0
+Metro Dr. (Fake) Clinic 404,HCP,Lucknow,North,Pharmacy,0
+Green Cross Dr. (Fake) Clinic 405,HCP,Pune,West,Pharmacy,0
+Green Cross Diagnostics Lab 406,Laboratory,Pune,West,Cardiology,0
+Vertex Dr. (Fake) Clinic 407,HCP,Lucknow,North,Pharmacy,0
+Noble Pharma Distributors 408,Distributor,Lucknow,North,Pharmacy,0
+Care Plus Pharmacy 409,Pharmacy,Mumbai,West,Pharmacy,0
+Green Cross Dr. (Fake) Clinic 410,HCP,Hyderabad,South,Cardiology,0
+Apex Clinic 411,Clinic,Delhi,North,General,0
+Green Cross Diagnostics Lab 412,Laboratory,Delhi,North,Oncology,0
+Orion Dr. (Fake) Clinic 413,HCP,Chennai,South,Oncology,0
+Lifeline Multispeciality Hospital 414,Hospital,Hyderabad,South,Oncology,100
+Apex Pharmacy 415,Pharmacy,Hyderabad,South,Oncology,0
+Medicare Pharma Distributors 416,Distributor,Pune,West,Cardiology,0
+Noble Pharma Distributors 417,Distributor,Lucknow,North,Pathology,0
+Care Plus Multispeciality Hospital 418,Hospital,Delhi,North,Oncology,100
+Lifeline Diagnostics Lab 419,Laboratory,Pune,West,Cardiology,0
+Orion Diagnostics Lab 420,Laboratory,Pune,West,Oncology,0
+Medicare Pharma Distributors 421,Distributor,Delhi,North,General,0
+Apex Multispeciality Hospital 422,Hospital,Hyderabad,South,Pathology,500
+Metro Dr. (Fake) Clinic 423,HCP,Bengaluru,South,Pharmacy,0
+Noble Pharma Distributors 424,Distributor,Kolkata,East,Pathology,0
+Green Cross Pharmacy 425,Pharmacy,Bengaluru,South,Pathology,0
+Apex Clinic 426,Clinic,Lucknow,North,General,0
+Vertex Diagnostics Lab 427,Laboratory,Mumbai,West,General,0
+Medicare Pharma Distributors 428,Distributor,Delhi,North,Pathology,0
+Care Plus Clinic 429,Clinic,Chennai,South,Pathology,0
+Orion Diagnostics Lab 430,Laboratory,Pune,West,Pathology,0
+Noble Pharmacy 431,Pharmacy,Delhi,North,Pathology,0
+Vertex Pharmacy 432,Pharmacy,Hyderabad,South,Pharmacy,0
+Apex Diagnostics Lab 433,Laboratory,Hyderabad,South,Cardiology,0
+Lifeline Pharma Distributors 434,Distributor,Lucknow,North,General,0
+Metro Dr. (Fake) Clinic 435,HCP,Kolkata,East,Oncology,0
+Orion Pharmacy 436,Pharmacy,Hyderabad,South,Pathology,0
+Care Plus Diagnostics Lab 437,Laboratory,Bengaluru,South,General,0
+Medicare Multispeciality Hospital 438,Hospital,Lucknow,North,Oncology,500
+Sunrise Dr. (Fake) Clinic 439,HCP,Bengaluru,South,General,0
+Medicare Pharma Distributors 440,Distributor,Delhi,North,Pathology,0
+Orion Clinic 441,Clinic,Chennai,South,General,0
+Apex Pharma Distributors 442,Distributor,Bengaluru,South,Oncology,0
+Care Plus Dr. (Fake) Clinic 443,HCP,Pune,West,General,0
+Vertex Clinic 444,Clinic,Kolkata,East,Pharmacy,0
+Sunrise Pharmacy 445,Pharmacy,Mumbai,West,Pharmacy,0
+Sunrise Diagnostics Lab 446,Laboratory,Chennai,South,Oncology,0
+Medicare Dr. (Fake) Clinic 447,HCP,Mumbai,West,Cardiology,0
+Sunrise Multispeciality Hospital 448,Hospital,Lucknow,North,Pathology,100
+Care Plus Pharma Distributors 449,Distributor,Bengaluru,South,Cardiology,0
+Lifeline Clinic 450,Clinic,Hyderabad,South,Oncology,0
+Metro Pharma Distributors 451,Distributor,Lucknow,North,Pharmacy,0
+Noble Clinic 452,Clinic,Hyderabad,South,General,0
+Metro Clinic 453,Clinic,Mumbai,West,Oncology,0
+Apex Clinic 454,Clinic,Delhi,North,Oncology,0
+Noble Pharmacy 455,Pharmacy,Pune,West,Cardiology,0
+Lifeline Clinic 456,Clinic,Pune,West,Pharmacy,0
+Vertex Clinic 457,Clinic,Bengaluru,South,Pathology,0
+Medicare Pharmacy 458,Pharmacy,Lucknow,North,Pharmacy,0
+Care Plus Pharmacy 459,Pharmacy,Delhi,North,General,0
+Metro Pharmacy 460,Pharmacy,Delhi,North,Cardiology,0
+Lifeline Multispeciality Hospital 461,Hospital,Hyderabad,South,Pharmacy,100
+Sunrise Dr. (Fake) Clinic 462,HCP,Pune,West,Pathology,0
+Metro Dr. (Fake) Clinic 463,HCP,Bengaluru,South,General,0
+Lifeline Diagnostics Lab 464,Laboratory,Mumbai,West,Cardiology,0
+Vertex Clinic 465,Clinic,Mumbai,West,Oncology,0
+Apex Dr. (Fake) Clinic 466,HCP,Bengaluru,South,Cardiology,0
+Noble Multispeciality Hospital 467,Hospital,Delhi,North,Oncology,50
+Orion Diagnostics Lab 468,Laboratory,Kolkata,East,Cardiology,0
+Care Plus Multispeciality Hospital 469,Hospital,Hyderabad,South,General,100
+Medicare Pharma Distributors 470,Distributor,Chennai,South,Oncology,0
+Sunrise Pharma Distributors 471,Distributor,Delhi,North,Oncology,0
+Noble Clinic 472,Clinic,Pune,West,Pharmacy,0
+Metro Multispeciality Hospital 473,Hospital,Bengaluru,South,Cardiology,50
+Green Cross Dr. (Fake) Clinic 474,HCP,Chennai,South,Oncology,0
+Orion Pharmacy 475,Pharmacy,Bengaluru,South,Pathology,0
+Green Cross Pharmacy 476,Pharmacy,Hyderabad,South,Oncology,0
+Care Plus Dr. (Fake) Clinic 477,HCP,Lucknow,North,Pharmacy,0
+Lifeline Pharmacy 478,Pharmacy,Hyderabad,South,Oncology,0
+Care Plus Dr. (Fake) Clinic 479,HCP,Bengaluru,South,Oncology,0
+Vertex Clinic 480,Clinic,Kolkata,East,General,0
+Orion Clinic 481,Clinic,Delhi,North,Pharmacy,0
+Vertex Dr. (Fake) Clinic 482,HCP,Delhi,North,Pathology,0
+Green Cross Pharmacy 483,Pharmacy,Lucknow,North,Pathology,0
+Orion Diagnostics Lab 484,Laboratory,Pune,West,Pathology,0
+Green Cross Clinic 485,Clinic,Mumbai,West,Pathology,0
+Metro Dr. (Fake) Clinic 486,HCP,Lucknow,North,Pathology,0
+Noble Clinic 487,Clinic,Delhi,North,Oncology,0
+Vertex Multispeciality Hospital 488,Hospital,Lucknow,North,General,100
+Orion Dr. (Fake) Clinic 489,HCP,Hyderabad,South,Pharmacy,0
+Sunrise Pharma Distributors 490,Distributor,Delhi,North,Pharmacy,0
+Noble Clinic 491,Clinic,Delhi,North,General,0
+Green Cross Pharmacy 492,Pharmacy,Pune,West,Pathology,0
+Noble Multispeciality Hospital 493,Hospital,Pune,West,General,100
+Care Plus Pharma Distributors 494,Distributor,Bengaluru,South,Cardiology,0
+Lifeline Clinic 495,Clinic,Hyderabad,South,Oncology,0
+Orion Diagnostics Lab 496,Laboratory,Chennai,South,Pathology,0
+Metro Multispeciality Hospital 497,Hospital,Hyderabad,South,General,250
+Lifeline Clinic 498,Clinic,Pune,West,General,0
+Orion Multispeciality Hospital 499,Hospital,Mumbai,West,Pharmacy,250
+Metro Dr. (Fake) Clinic 500,HCP,Hyderabad,South,Pathology,0
+CARE PLUS DIAGNOSTICS LAB 305,Laboratory,Mumbai,West,General,0
+GREEN CROSS MULTISPECIALITY HOSP. 341,Hospital,Kolkata,East,Pathology,250
+APEX PHARMACY 48,Pharmacy,Bengaluru,South,General,0
+GREEN CROSS DIAGNOSTICS LAB 68,Laboratory,Delhi,North,General,0
+VERTEX CLINIC 480,Clinic,Kolkata,East,General,0
+METRO DR. (FAKE) CLINIC 486,HCP,Lucknow,North,Oncology,0
+GREEN CROSS PHARMA DISTRIBUTORS 311,Distributor,Bengaluru,South,Cardiology,0
+LIFELINE CLINIC 32,Clinic,Pune,West,Oncology,0
+GREEN CROSS PHARMA DISTRIBUTORS 250,Distributor,Hyderabad,South,Pathology,0
+LIFELINE PHARMACY 91,Pharmacy,Mumbai,West,Pharmacy,0
+APEX PHARMACY 323,Pharmacy,Hyderabad,South,General,0
+SUNRISE CLINIC 169,Clinic,Hyderabad,South,General,0
+MEDICARE PHARMA DISTRIBUTORS 120,Distributor,Chennai,South,Oncology,0
+VERTEX PHARMACY 67,Pharmacy,Lucknow,North,Oncology,0
+GREEN CROSS MULTISPECIALITY HOSP. 306,Hospital,Chennai,South,Pathology,50
+VERTEX PHARMA DISTRIBUTORS 190,Distributor,Chennai,South,Oncology,0
+METRO DR. (FAKE) CLINIC 435,HCP,Kolkata,East,General,0
+NOBLE PHARMA DISTRIBUTORS 290,Distributor,Delhi,North,Oncology,0
+APEX PHARMACY 143,Pharmacy,Delhi,North,Pathology,0
+CARE PLUS CLINIC 147,Clinic,Chennai,South,Pathology,0
+ORION MULTISPECIALITY HOSP. 294,Hospital,Kolkata,East,Pathology,250
+NOBLE PHARMACY 313,Pharmacy,Chennai,South,Oncology,0
+ORION CLINIC 312,Clinic,Lucknow,North,General,0
+NOBLE MULTISPECIALITY HOSP. 493,Hospital,Pune,West,Pathology,250
+VERTEX PHARMACY 66,Pharmacy,Pune,West,Pharmacy,0
