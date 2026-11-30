@@ -1,0 +1,26 @@
+lead_a,lead_b,name_a,name_b,similarity,matched_fields,status
+120,513,Medicare Pharma Distributors 120,MEDICARE PHARMA DISTRIBUTORS 120,1.0,"city,email,name,org_type,phone",auto_merge
+143,519,Apex Pharmacy 143,APEX PHARMACY 143,1.0,"city,email,name,org_type,phone",auto_merge
+147,520,Care Plus Clinic 147,CARE PLUS CLINIC 147,1.0,"city,email,name,org_type,phone",auto_merge
+169,512,Sunrise Clinic 169,SUNRISE CLINIC 169,1.0,"city,email,name,org_type,phone",auto_merge
+190,516,Vertex Pharma Distributors 190,VERTEX PHARMA DISTRIBUTORS 190,1.0,"city,email,name,org_type,phone",auto_merge
+250,509,Green Cross Pharma Distributors 250,GREEN CROSS PHARMA DISTRIBUTORS 250,1.0,"city,email,name,org_type,phone",auto_merge
+290,518,Noble Pharma Distributors 290,NOBLE PHARMA DISTRIBUTORS 290,1.0,"city,email,name,org_type,phone",auto_merge
+294,521,Orion Multispeciality Hospital 294,ORION MULTISPECIALITY HOSP. 294,1.0,"city,email,name,org_type,phone",auto_merge
+305,501,Care Plus Diagnostics Lab 305,CARE PLUS DIAGNOSTICS LAB 305,1.0,"city,email,name,org_type,phone",auto_merge
+306,515,Green Cross Multispeciality Hospital 306,GREEN CROSS MULTISPECIALITY HOSP. 306,1.0,"city,email,name,org_type,phone",auto_merge
+311,507,Green Cross Pharma Distributors 311,GREEN CROSS PHARMA DISTRIBUTORS 311,1.0,"city,email,name,org_type,phone",auto_merge
+312,523,Orion Clinic 312,ORION CLINIC 312,1.0,"city,email,name,org_type,phone",auto_merge
+313,522,Noble Pharmacy 313,NOBLE PHARMACY 313,1.0,"city,email,name,org_type,phone",auto_merge
+323,511,Apex Pharmacy 323,APEX PHARMACY 323,1.0,"city,email,name,org_type,phone",auto_merge
+32,508,Lifeline Clinic 32,LIFELINE CLINIC 32,1.0,"city,email,name,org_type,phone",auto_merge
+341,502,Green Cross Multispeciality Hospital 341,GREEN CROSS MULTISPECIALITY HOSP. 341,1.0,"city,email,name,org_type,phone",auto_merge
+435,517,Metro Dr. (Fake) Clinic 435,METRO DR. (FAKE) CLINIC 435,1.0,"city,email,name,org_type,phone",auto_merge
+480,505,Vertex Clinic 480,VERTEX CLINIC 480,1.0,"city,email,name,org_type,phone",auto_merge
+486,506,Metro Dr. (Fake) Clinic 486,METRO DR. (FAKE) CLINIC 486,1.0,"city,email,name,org_type,phone",auto_merge
+48,503,Apex Pharmacy 48,APEX PHARMACY 48,1.0,"city,email,name,org_type,phone",auto_merge
+493,524,Noble Multispeciality Hospital 493,NOBLE MULTISPECIALITY HOSP. 493,1.0,"city,email,name,org_type,phone",auto_merge
+66,525,Vertex Pharmacy 66,VERTEX PHARMACY 66,1.0,"city,email,name,org_type,phone",auto_merge
+67,514,Vertex Pharmacy 67,VERTEX PHARMACY 67,1.0,"city,email,name,org_type,phone",auto_merge
+68,504,Green Cross Diagnostics Lab 68,GREEN CROSS DIAGNOSTICS LAB 68,1.0,"city,email,name,org_type,phone",auto_merge
+91,510,Lifeline Pharmacy 91,LIFELINE PHARMACY 91,1.0,"city,email,name,org_type,phone",auto_merge

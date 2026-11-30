@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+rapidfuzz
+matplotlib
+anthropic   # optional: only for LLM-written emails

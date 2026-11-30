@@ -1,0 +1,11 @@
+rep_id,name,city,territory,specialty,segment,open_leads,available
+1,Rep 1,Chennai,South,Oncology,Pharmacy,10,1
+2,Rep 2,Mumbai,West,Cardiology,Pharmacy,5,1
+3,Rep 3,Lucknow,North,Oncology,Hospital,4,1
+4,Rep 4,Mumbai,West,Oncology,HCP,8,0
+5,Rep 5,Mumbai,West,Vaccines,HCP,10,1
+6,Rep 6,Hyderabad,South,Vaccines,Laboratory,10,1
+7,Rep 7,Mumbai,West,Diagnostics,Hospital,4,0
+8,Rep 8,Chennai,South,Diagnostics,Laboratory,21,1
+9,Rep 9,Bengaluru,South,Vaccines,HCP,5,0
+10,Rep 10,Chennai,South,Diagnostics,Pharmacy,21,1

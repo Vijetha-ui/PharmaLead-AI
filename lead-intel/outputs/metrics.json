@@ -1,0 +1,19 @@
+{
+  "n_train": 400,
+  "n_test": 100,
+  "base_rate": 0.294,
+  "auc_logreg": 0.808644973288004,
+  "auc_xgb_raw": 0.7935891209324916,
+  "auc_xgb_calibrated": 0.7887323943661972,
+  "precision_top20_logreg": 0.55,
+  "precision_top20_xgb": 0.5,
+  "brier_raw": 0.16957668960094452,
+  "brier_calibrated": 0.18892506923812502,
+  "confusion_at_warm_threshold": {
+    "tn": 59,
+    "fp": 12,
+    "fn": 14,
+    "tp": 15
+  },
+  "note": "Synthetic data: metrics reflect how the labels were generated, not real-world performance."
+}
