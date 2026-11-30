@@ -7,14 +7,13 @@ from dotenv import load_dotenv
 # Load environment variables from .env (if present)
 load_dotenv()
 
-# Load Supabase connection info from environment (placeholders for now)
-SUPABASE_URL = os.getenv("SUPABASE_URL")
-SUPABASE_KEY = os.getenv("SUPABASE_KEY")
+
+# Supabase client will be loaded lazily via get_supabase()
 
 app = FastAPI(title="PharmaLead AI Backend")
 
-# Import the Supabase client singleton
-from ..supabase_client import supabase
+# Import the lazy Supabase loader
+from .supabase_client import get_supabase
 from fastapi.responses import JSONResponse
 
 
@@ -36,7 +35,7 @@ def health_check():
 @app.get("/leads")
 def get_leads():
     try:
-        res = supabase.from_("leads").select("*").execute()
+        res = get_supabase().from_("leads").select("*").execute()
         return res.data
     except Exception as e:
         return JSONResponse(status_code=500, content={"error": f"Unable to fetch leads: {e}"})
@@ -44,7 +43,7 @@ def get_leads():
 @app.get("/reps")
 def get_reps():
     try:
-        res = supabase.from_("reps").select("*").execute()
+        res = get_supabase().from_("reps").select("*").execute()
         return res.data
     except Exception as e:
         return JSONResponse(status_code=500, content={"error": f"Unable to fetch reps: {e}"})
@@ -52,7 +51,7 @@ def get_reps():
 @app.get("/assignments")
 def get_assignments():
     try:
-        res = supabase.from_("assignments").select("*").execute()
+        res = get_supabase().from_("assignments").select("*").execute()
         return res.data
     except Exception as e:
         return JSONResponse(status_code=500, content={"error": f"Unable to fetch assignments: {e}"})
