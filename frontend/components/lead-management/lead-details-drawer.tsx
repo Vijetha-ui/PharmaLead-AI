@@ -1,10 +1,12 @@
 'use client'
 
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import {
+  AlertTriangle,
   Building2,
   Calendar,
   FileText,
+  GitMerge,
   Mail,
   MapPin,
   MessageSquare,
@@ -20,6 +22,7 @@ import {
 import { Button } from '@/components/ui/button'
 import { AiScore, PriorityBadge, StatusBadge } from '@/components/leads/lead-badges'
 import { cn } from '@/lib/utils'
+import type { DuplicateMatch } from '@/lib/lead-duplicates'
 import { statuses, type ActivityType, type ManagedLead } from '@/lib/lead-management-data'
 import type { LeadStatus } from '@/lib/mock-data'
 import { Select } from './form-controls'
@@ -47,18 +50,52 @@ function scoreBreakdown(lead: ManagedLead) {
   ]
 }
 
+function chooseOriginalPair(current: ManagedLead, other: ManagedLead) {
+  const currentIsNew = current.id.startsWith('LD-25')
+  const otherIsNew = other.id.startsWith('LD-25')
+
+  if (!currentIsNew && otherIsNew) return { primary: current, duplicate: other }
+  if (currentIsNew && !otherIsNew) return { primary: other, duplicate: current }
+
+  if (currentIsNew && otherIsNew) {
+    const nA = Number(current.id.replace(/\D/g, ''))
+    const nB = Number(other.id.replace(/\D/g, ''))
+    if (Number.isFinite(nA) && Number.isFinite(nB) && nA !== nB) {
+      return nA < nB
+        ? { primary: current, duplicate: other }
+        : { primary: other, duplicate: current }
+    }
+  }
+
+  const tA = Date.parse(current.createdAt)
+  const tB = Date.parse(other.createdAt)
+  if (!Number.isNaN(tA) && !Number.isNaN(tB) && tA !== tB) {
+    return tA <= tB
+      ? { primary: current, duplicate: other }
+      : { primary: other, duplicate: current }
+  }
+
+  return { primary: current, duplicate: other }
+}
+
 export function LeadDetailsDrawer({
   lead,
   onClose,
   onStatusChange,
+  duplicateMatches = [],
+  onMergeDuplicate,
 }: {
   lead: ManagedLead | null
   onClose: () => void
   onStatusChange: (lead: ManagedLead, status: LeadStatus) => void
+  duplicateMatches?: DuplicateMatch[]
+  onMergeDuplicate?: (primaryId: string, duplicateId: string) => void
 }) {
   const closeRef = useRef<HTMLButtonElement>(null)
+  const [confirmTargetId, setConfirmTargetId] = useState<string | null>(null)
 
   useEffect(() => {
+    setConfirmTargetId(null)
     if (!lead) return
     closeRef.current?.focus()
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
@@ -100,6 +137,77 @@ export function LeadDetailsDrawer({
         </header>
 
         <div className="flex-1 overflow-y-auto">
+          {duplicateMatches.length > 0 && (
+            <section className="border-b border-border bg-warning-soft/70 p-4 px-6" aria-label="Duplicate lead warning">
+              <div className="flex items-start gap-3">
+                <AlertTriangle className="mt-0.5 size-4 shrink-0 text-warning" aria-hidden="true" />
+                <div className="min-w-0 flex-1 text-sm">
+                  <p className="font-semibold text-foreground">
+                    {duplicateMatches.length} potential duplicate{duplicateMatches.length > 1 ? 's' : ''} found
+                  </p>
+                  <div className="mt-2 flex flex-col gap-2">
+                    {duplicateMatches.map((match) => {
+                      const { primary, duplicate } = chooseOriginalPair(lead, match.lead)
+                      const isConfirming = confirmTargetId === match.lead.id
+                      return (
+                        <div key={match.lead.id} className="rounded-lg border border-border bg-card p-3">
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <p className="font-medium text-foreground">
+                              <span className="font-mono text-xs text-muted-foreground">{match.lead.id}</span> · {match.lead.name}
+                            </p>
+                            <span className="font-mono text-xs text-muted-foreground">
+                              Score {match.lead.aiScore} · {match.lead.status}
+                            </span>
+                          </div>
+                          <p className="mt-0.5 text-xs text-muted-foreground">
+                            {match.lead.organization} · {match.reasons.join(' · ')}
+                          </p>
+                          {onMergeDuplicate && (
+                            <div className="mt-2.5">
+                              {isConfirming ? (
+                                <div className="flex flex-col gap-2 rounded-md bg-muted/60 p-2.5 text-xs">
+                                  <p className="text-foreground">
+                                    Confirm merge: <span className="font-mono font-semibold">{primary.id}</span> will be retained as the primary record (highest score {Math.max(primary.aiScore, duplicate.aiScore)}, complete details, and merged history). <span className="font-mono">{duplicate.id}</span> will be consolidated into it.
+                                  </p>
+                                  <div className="flex gap-2">
+                                    <Button
+                                      size="xs"
+                                      onClick={() => {
+                                        onMergeDuplicate(primary.id, duplicate.id)
+                                        setConfirmTargetId(null)
+                                      }}
+                                    >
+                                      Confirm Merge
+                                    </Button>
+                                    <Button
+                                      size="xs"
+                                      variant="outline"
+                                      onClick={() => setConfirmTargetId(null)}
+                                    >
+                                      Cancel
+                                    </Button>
+                                  </div>
+                                </div>
+                              ) : (
+                                <Button
+                                  size="xs"
+                                  variant="outline"
+                                  onClick={() => setConfirmTargetId(match.lead.id)}
+                                >
+                                  <GitMerge aria-hidden="true" />
+                                  Merge with {match.lead.id}
+                                </Button>
+                              )}
+                            </div>
+                          )}
+                        </div>
+                      )
+                    })}
+                  </div>
+                </div>
+              </div>
+            </section>
+          )}
           <section className="border-b border-border p-6" aria-labelledby="score-heading">
             <div className="rounded-xl bg-gradient-to-br from-indigo-soft to-teal-soft p-4">
               <div className="flex items-start justify-between gap-4">

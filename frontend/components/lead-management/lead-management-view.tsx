@@ -20,6 +20,7 @@ import { AddLeadDialog, type NewLeadInput } from './add-lead-dialog'
 import { emptyFilters, LeadFilters, type LeadFilterState } from './lead-filters'
 import { LeadDetailsDrawer } from './lead-details-drawer'
 import { ManagedLeadsTable } from './managed-leads-table'
+import { findDuplicateLeads, mergeLeadRecords } from '@/lib/lead-duplicates'
 
 const STORAGE_KEY = 'pharmalead-managed-leads'
 
@@ -145,6 +146,11 @@ export function LeadManagementView() {
   const selectedLead =
     leads.find((lead) => lead.id === selectedId) ?? null
 
+  const selectedDuplicates = useMemo(
+    () => (selectedLead ? findDuplicateLeads(selectedLead, leads, selectedLead.id) : []),
+    [selectedLead, leads]
+  )
+
   const removedCount =
     managedLeads.length + addedCount - leads.length
 
@@ -212,8 +218,7 @@ export function LeadManagementView() {
     }, 4000)
   }
 
-  // ADD NEW LEAD
-  const handleAdd = (input: NewLeadInput) => {
+  const buildManagedLead = (id: string, input: NewLeadInput): ManagedLead => {
     const { score, priority } = scoreLead(input)
 
     const territory =
@@ -221,7 +226,7 @@ export function LeadManagementView() {
       'Northeast'
 
     const base = {
-      id: `LD-${25001 + addedCount}`,
+      id,
       name: input.name,
       title: input.title || 'Contact',
       organization: input.organization,
@@ -246,10 +251,15 @@ export function LeadManagementView() {
       owner: null,
     }
 
-    const lead: ManagedLead = {
+    return {
       ...base,
       activities: buildActivities(base),
     }
+  }
+
+  // ADD NEW LEAD
+  const handleAdd = (input: NewLeadInput) => {
+    const lead = buildManagedLead(`LD-${25001 + addedCount}`, input)
 
     setLeads((current) => [lead, ...current])
     setAddedCount((n) => n + 1)
@@ -257,7 +267,54 @@ export function LeadManagementView() {
     setHighlightId(lead.id)
 
     showToast(
-      `${lead.name} added with an AI score of ${score} (${priority} priority).`
+      `${lead.name} added with an AI score of ${lead.aiScore} (${lead.priority} priority).`
+    )
+  }
+
+  // MERGE NEW SUBMISSION INTO AN EXISTING LEAD
+  const handleMergeIncoming = (existingLead: ManagedLead, input: NewLeadInput) => {
+    const incomingLead = buildManagedLead(existingLead.id, input)
+    const merged = mergeLeadRecords(
+      existingLead,
+      incomingLead,
+      'Merged duplicate submission'
+    )
+
+    setLeads((current) =>
+      current.map((l) => (l.id === existingLead.id ? merged : l))
+    )
+    setFilters(emptyFilters)
+    setHighlightId(merged.id)
+
+    showToast(
+      `Merged submission into ${merged.id} (${merged.name}) with AI score ${merged.aiScore}.`
+    )
+  }
+
+  // MERGE TWO EXISTING LEADS (REQUIRES USER CONFIRMATION IN DRAWER)
+  const handleMergeExisting = (primaryId: string, duplicateId: string) => {
+    const primary = leads.find((l) => l.id === primaryId)
+    const duplicate = leads.find((l) => l.id === duplicateId)
+    if (!primary || !duplicate || primary.id === duplicate.id) return
+
+    const merged = mergeLeadRecords(
+      primary,
+      duplicate,
+      `Merged duplicate lead ${duplicate.id}`
+    )
+
+    setLeads((current) =>
+      current
+        .filter((l) => l.id !== duplicateId)
+        .map((l) => (l.id === primaryId ? merged : l))
+    )
+    if (selectedId === duplicateId) {
+      setSelectedId(primaryId)
+    }
+    setHighlightId(primaryId)
+
+    showToast(
+      `Merged ${duplicate.id} into original lead ${primary.id} (${merged.name}).`
     )
   }
 
@@ -452,12 +509,16 @@ export function LeadManagementView() {
         open={addOpen}
         onOpenChange={setAddOpen}
         onSubmit={handleAdd}
+        existingLeads={leads}
+        onMergeDuplicate={handleMergeIncoming}
       />
 
       <LeadDetailsDrawer
         lead={selectedLead}
         onClose={closeDrawer}
         onStatusChange={handleStatusChange}
+        duplicateMatches={selectedDuplicates}
+        onMergeDuplicate={handleMergeExisting}
       />
 
       {toast && (
