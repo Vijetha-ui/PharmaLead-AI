@@ -133,7 +133,7 @@ Open http://localhost:5173 (frontend) and http://localhost:8000/docs (API docs).
 
 - `https://kommodo.ai/i/ZCXgJvIiFCJ2GxKIMntC` — lead detail with SHAP reasons
 - `https://kommodo.ai/i/Ey1O86Ak7UIAgmCz2c7T` — manager dashboard
-- `https://kommodo.ai/i/KyEBR2372SNxUvcFSrl9` — duplicate merge view
+- `https://kommodo.ai/i/sMkOK6NoaVuEvAf6mLxB` — duplicate merge view
 
 ## Model Performance
 
