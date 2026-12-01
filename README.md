@@ -127,7 +127,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173 (frontend) and http://localhost:8000/docs (API docs).
+Open http://localhost:3000/ (frontend) and http://localhost:8000/docs (API docs).
 
 ## Screenshots / Demo Video
 
