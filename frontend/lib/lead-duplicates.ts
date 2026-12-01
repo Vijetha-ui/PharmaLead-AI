@@ -445,12 +445,23 @@ export function mergeLeadRecords(
   }
 
   const seenActivityKeys = new Set<string>()
+  const seenActivityIds = new Set<string>()
   const mergedActivities: Activity[] = []
   for (const item of [mergeEntry, ...primary.activities, ...incoming.activities]) {
     const key = `${item.type}|${item.title}|${item.detail}`
     if (seenActivityKeys.has(key)) continue
     seenActivityKeys.add(key)
-    mergedActivities.push(item)
+
+    let uniqueId = item.id
+    if (seenActivityIds.has(uniqueId)) {
+      let suffix = 1
+      while (seenActivityIds.has(`${item.id}-merged-${suffix}`)) {
+        suffix += 1
+      }
+      uniqueId = `${item.id}-merged-${suffix}`
+    }
+    seenActivityIds.add(uniqueId)
+    mergedActivities.push(uniqueId === item.id ? item : { ...item, id: uniqueId })
   }
 
   return {
